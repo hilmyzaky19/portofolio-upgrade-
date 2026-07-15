@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hilmy Zaky | Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<div id="loading-screen">
+
+    <div class="loading-content">
+
+        <div class="loading-skull">
+            💀
+        </div>
+
+        <h1 class="loading-title" data-text="HILMY ZAKY">
+            HILMY ZAKY
+        </h1>
+
+        <p class="loading-subtitle">
+            PORTFOLIO
+        </p>
+
+        <div class="pixel-bar">
+
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+            <div class="pixel"></div>
+
+        </div>
+
+        <p class="loading-percent">0%</p>
+
+        <p class="loading-tip">
+            Preparing Portfolio...
+        </p>
+
+        <button id="startLoading" class="start-btn">
+            ► CLICK TO START ◄
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- ================= DOTTED SURFACE BACKGROUND ================= -->
+    <div class="dotted-bg-wrap">
+        <canvas id="dotted-bg"></canvas>
+    </div>
+
+    <!-- ================= LOGO ================= -->
+
+    <header>
+        <div class="logo">
+            portofolio<span>.</span>
+        </div>
+    </header>
+
+    <!-- ================= ANIME NAVBAR (SKULL EDITION) ================= -->
+
+    <nav class="anime-navbar" id="animeNavbar">
+
+        <a href="#home" class="nav-item active" data-name="home">
+            <span class="nav-icon"><i class="fa-solid fa-house"></i></span>
+            <span class="nav-label">Home</span>
+        </a>
+
+        <a href="#about" class="nav-item" data-name="about">
+            <span class="nav-icon"><i class="fa-solid fa-user"></i></span>
+            <span class="nav-label">About</span>
+        </a>
+
+        <a href="#skills" class="nav-item" data-name="skills">
+            <span class="nav-icon"><i class="fa-solid fa-code"></i></span>
+            <span class="nav-label">Skills</span>
+        </a>
+
+        <a href="#project" class="nav-item" data-name="project">
+            <span class="nav-icon"><i class="fa-solid fa-diagram-project"></i></span>
+            <span class="nav-label">Project</span>
+        </a>
+
+        <a href="#contact" class="nav-item" data-name="contact">
+            <span class="nav-icon"><i class="fa-solid fa-envelope"></i></span>
+            <span class="nav-label">Contact</span>
+        </a>
+
+        <!-- Skull mascot -->
+        <div class="nav-mascot" id="navMascot">
+            <div class="skull-wrap">
+                <span class="skull-emoji">💀</span>
+                <span class="skull-spark spark-1">✨</span>
+                <span class="skull-spark spark-2">✨</span>
+            </div>
+        </div>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+   <section id="home" class="home hero-hidden">
+
+        <div class="home-text">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Hilmy Zaky</h1>
+
+            <h2>Frontend Developer</h2>
+
+            <p>
+                Saya sedang belajar Web Development dan
+                memiliki ketertarikan pada Frontend
+                menggunakan HTML, CSS, dan JavaScript.
+            </p>
+
+            <a href="#contact" class="btn">
+                Contact Me
+            </a>
+
+        </div>
+
+        <div class="home-img">
+
+            <img src="assets/profile.png" alt="Profile">
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <p id="typing-text"></p>
+
+</section>
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skill-box">
+
+            <div class="card">
+
+                <i class="fa-brands fa-html5"></i>
+
+                <h3>HTML</h3>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-brands fa-css3-alt"></i>
+
+                <h3>CSS</h3>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-brands fa-js"></i>
+
+                <h3>JavaScript</h3>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-brands fa-git-alt"></i>
+
+                <h3>Git</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PROJECT ================= -->
+
+<section id="project">
+
+    <h2>My Projects</h2>
+
+    <div class="project-box">
+
+        <!-- Weather App -->
+        <div class="project-card">
+
+            <img src="assets/wheater.png" alt="Weather App" class="pixelate" data-pixel="7">
+
+            <span class="project-status">COMPLETED</span>
+
+            <h3>
+<i class="fa-solid fa-cloud"></i>
+Weather App
+</h3>   
+            <p>
+                Website cuaca yang dibuat menggunakan API untuk menampilkan informasi cuaca secara real-time oh iya emang tampang awal nya polos ketik kota nya dlu baru muncul tampilan nya hehehehe😁😁🙏🏻.
+            </p>
+
+            <div class="project-btn">
+                <a href="https://wheater-app-peach.vercel.app/" target="_blank">
+                    cek dah
+                </a>
+            </div>
+
+        </div>
+
+        <!-- POS -->
+        <div class="project-card">
+
+            <img src="assets/kasir.png" alt="POS" class="pixelate" data-pixel="7">
+
+            <span class="project-status">COMPLETED</span>
+   
+            <h3> <i class="fa-solid fa-cash-register"></i>..  Hilmy Shop POS</h3>
+            
+
+            <p>
+                Sistem Point of Sale sederhana untuk mengelola transaksi penjualan, masukin email nya dummy@gmail.com, terus pw nya cuki123 xixixixi😂.
+            </p>
+
+            <div class="project-btn">
+                <a href="https://hilmyshop.netlify.app/" target="_blank">
+                    cek dah
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Gacha -->
+        <div class="project-card">
+
+            <img src="assets/todo.png" alt="Gacha" class="pixelate" data-pixel="7">
+
+<span class="project-status">COMPLETED</span>
+<i class="fa-solid fa-list-check"></i>
+            <h3>Gacha Project</h3>
+          
+
+            <p>
+                Project simulasi gacha sederhana menggunakan JavaScript, oh iya belom aku tambahin fitur gambar nya yaa soal nya karakter nya banyak banget takut kena copiright juga hehehehe😁😁🙏🏻.
+            </p>
+
+            <div class="project-btn">
+                <a href="https://project-gaca-sederhana.netlify.app" target="_blank">
+                    cek dah 
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+      <div class="contact-terminal">
+
+    <h3>> CONTACT TERMINAL</h3>
+
+    <a href="https://discord.com/channels/@me" target="_blank" class="contact-item">
+
+        <i class="fa-brands fa-discord"></i>
+
+        <span>Discord</span>
+
+    </a>
+
+    <a href="https://github.com/hilmyzaky19" target="_blank" class="contact-item">
+
+        <i class="fa-brands fa-github"></i>
+
+        <span>GitHub</span>
+
+    </a>
+
+    <a href="https://www.instagram.com/hlmy_zaky12/" target="_blank" class="contact-item">
+
+        <i class="fa-brands fa-instagram"></i>
+
+        <span>Instagram</span>
+
+    </a>
+
+    <a href="https://www.facebook.com/hilmy.zaky.58?locale=id_ID" target="_blank" class="contact-item">
+
+        <i class="fa-brands fa-facebook"></i>
+
+        <span>Facebook</span>
+
+    </a>
+
+</div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Hilmy Zaky | All Rights Reserved
+        </p>
+
+    </footer>
+
+    <audio id="typingSound" src="assets/type.mp3"></audio>
+
+ <script src="script.js"></script>
+
+
+
+</body>
+</html>
