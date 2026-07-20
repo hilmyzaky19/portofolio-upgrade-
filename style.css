@@ -246,11 +246,15 @@ header{
     filter:contrast(1.2) saturate(1.1);
 }
 
-.skull-emoji{
-    display:block;
-    font-size:34px;
+.skull-icon{
+    display:grid;
+    place-items:center;
+    width:40px;
+    height:40px;
     line-height:1;
-    filter:drop-shadow(3px 3px 0 rgba(212,175,55,.7));
+    color:var(--cream);
+    font-size:30px;
+    text-shadow:3px 3px 0 rgba(212,175,55,.7);
 }
 
 .nav-mascot.hovered .skull-wrap{
@@ -523,6 +527,86 @@ section h2{
 }
 
 /* ===========================
+   EXPERIENCE
+=========================== */
+
+.experience-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.experience-card{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    min-height:300px;
+    padding:28px;
+    background:var(--surface);
+    border:3px solid var(--ink);
+    clip-path:var(--pixel-clip);
+    box-shadow:6px 6px 0 var(--ink);
+    opacity:0;
+    transform:translateY(20px);
+    transition:transform .12s steps(3), box-shadow .12s steps(3), background .12s steps(3);
+}
+
+.experience-card.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.experience-card:hover{
+    background:var(--surface-2);
+    transform:translate(-3px,-3px);
+    box-shadow:9px 9px 0 var(--gold);
+}
+
+.experience-icon{
+    display:grid;
+    place-items:center;
+    width:52px;
+    height:52px;
+    margin-bottom:22px;
+    background:var(--gold);
+    color:var(--ink);
+    font-size:23px;
+    border:3px solid var(--ink);
+    clip-path:var(--pixel-clip-sm);
+    box-shadow:4px 4px 0 var(--ink);
+}
+
+.experience-period{
+    margin-bottom:14px;
+    color:var(--cyan);
+    font-family:'Press Start 2P', monospace;
+    font-size:8px;
+    line-height:1.6;
+}
+
+.experience-card h3{
+    margin-bottom:10px;
+    color:var(--gold);
+    font-size:12px;
+    line-height:1.6;
+}
+
+.experience-card h4{
+    margin-bottom:16px;
+    color:var(--cream);
+    font-family:'Pixelify Sans', sans-serif;
+    font-size:15px;
+    font-weight:600;
+    line-height:1.5;
+}
+
+.experience-card > p:last-child{
+    color:#ccc6b8;
+    font-size:15px;
+    line-height:1.7;
+}
+
+/* ===========================
    PROJECT
 =========================== */
 
@@ -541,6 +625,8 @@ section h2{
     transition:transform .12s steps(3), box-shadow .12s steps(3);
     opacity:0;
     transform:translateY(20px);
+    display:flex;
+    flex-direction:column;
 
 }
 .project-card{
@@ -635,6 +721,7 @@ section h2{
 
 .project-btn{
     margin:20px;
+    margin-top:auto;
 }
 
 .project-btn a{
@@ -733,6 +820,15 @@ footer{
 =========================== */
 
 @media(max-width:768px){
+
+.experience-box{
+    grid-template-columns:1fr;
+    gap:22px;
+}
+
+.experience-card{
+    min-height:0;
+}
 
 .anime-navbar{
 

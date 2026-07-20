@@ -322,7 +322,7 @@ startBtn.addEventListener("click", () => {
 // Efek Muncul Saat Scroll
 // ==============================
 
-const cards = document.querySelectorAll(".card, .project-card");
+const cards = document.querySelectorAll(".card, .experience-card, .project-card");
 
 const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {

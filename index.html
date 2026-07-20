@@ -18,8 +18,8 @@
 
     <div class="loading-content">
 
-        <div class="loading-skull">
-            💀
+        <div class="loading-skull" aria-hidden="true">
+            <i class="fa-solid fa-skull"></i>
         </div>
 
         <h1 class="loading-title" data-text="HILMY ZAKY">
@@ -72,12 +72,12 @@
 
 </div>
 
-    <!-- ================= DOTTED SURFACE BACKGROUND ================= -->
+    <!--  DOTTED SURFACE BACKGROUND  -->
     <div class="dotted-bg-wrap">
         <canvas id="dotted-bg"></canvas>
     </div>
 
-    <!-- ================= LOGO ================= -->
+    <!--LOGO  -->
 
     <header>
         <div class="logo">
@@ -104,6 +104,11 @@
             <span class="nav-label">Skills</span>
         </a>
 
+        <a href="#experience" class="nav-item" data-name="experience">
+            <span class="nav-icon"><i class="fa-solid fa-briefcase"></i></span>
+            <span class="nav-label">Experience</span>
+        </a>
+
         <a href="#project" class="nav-item" data-name="project">
             <span class="nav-icon"><i class="fa-solid fa-diagram-project"></i></span>
             <span class="nav-label">Project</span>
@@ -117,7 +122,7 @@
         <!-- Skull mascot -->
         <div class="nav-mascot" id="navMascot">
             <div class="skull-wrap">
-                <span class="skull-emoji">💀</span>
+                <i class="fa-solid fa-skull skull-icon" aria-hidden="true"></i>
                 <span class="skull-spark spark-1">✨</span>
                 <span class="skull-spark spark-2">✨</span>
             </div>
@@ -211,6 +216,48 @@
 
     </section>
 
+    <!-- ================= EXPERIENCE ================= -->
+
+    <section id="experience">
+
+        <h2>Pengalaman</h2>
+
+        <div class="experience-box">
+
+            <article class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-mosque"></i></div>
+                <p class="experience-period">2023 — 2026</p>
+                <h3>Imam Tarawih</h3>
+                <h4>Masjid Darussalam · Wajo, Sulawesi Selatan</h4>
+                <p>
+                    Memimpin pelaksanaan salat Tarawih dan Witir selama bulan Ramadan, serta membantu menjaga kelancaran dan kekhusyukan ibadah jamaah.
+                </p>
+            </article>
+
+            <article class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                <p class="experience-period">8 bulan · 2024</p>
+                <h3>Daily Worker</h3>
+                <h4>Shopee Express<br>Cakung DC</h4>
+                <p>
+                    Mendukung operasional pengiriman harian melalui proses sortir, pemindaian, pengemasan, serta penataan paket agar siap dikirim tepat waktu.
+                </p>
+            </article>
+
+            <article class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-drumstick-bite"></i></div>
+                <p class="experience-period">8 bulan · 2025</p>
+                <h3>Karyawan Peternakan Ayam Potong</h3>
+                <h4>Peternakan Ayam Potong</h4>
+                <p>
+                    Merawat ayam potong melalui pemberian pakan dan minum, menjaga kebersihan kandang, memantau kondisi ternak, serta membantu proses panen.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
     <!-- ================= PROJECT ================= -->
 
 <section id="project">
@@ -236,7 +283,7 @@ Weather App
 
             <div class="project-btn">
                 <a href="https://wheater-app-peach.vercel.app/" target="_blank">
-                    cek dah
+                    masuk
                 </a>
             </div>
 
@@ -258,7 +305,7 @@ Weather App
 
             <div class="project-btn">
                 <a href="https://hilmyshop.netlify.app/" target="_blank">
-                    cek dah
+                    masuk
                 </a>
             </div>
 
@@ -280,14 +327,53 @@ Weather App
 
             <div class="project-btn">
                 <a href="https://project-gaca-sederhana.netlify.app" target="_blank">
-                    cek dah 
+                    masuk
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Taskflow -->
+        <div class="project-card">
+
+            <img src="assets/taskflow.png" alt="Taskflow" class="pixelate" data-pixel="7">
+
+            <span class="project-status">COMPLETED</span>
+            <h3><i class="fa-solid fa-list-check"></i> Taskflow</h3>
+
+            <p>
+                TaskFlow adalah aplikasi task management modern yang membantu pengguna mengatur pekerjaan dan aktivitas sehari-hari secara efisien. Dibangun menggunakan Vanilla JavaScript, aplikasi ini menerapkan konsep CRUD (Create, Read, Update, Delete), Local Storage, serta antarmuka yang responsif untuk memberikan pengalaman pengguna yang sederhana namun nyaman.
+            </p>
+
+            <div class="project-btn">
+                <a href="https://taskflowhilmy.netlify.app/" target="_blank">
+                    masuk
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Pocketflow -->
+        <div class="project-card">
+
+            <img src="assets/pocketflow.png" alt="Pocketflow" class="pixelate" data-pixel="7">
+
+            <span class="project-status">COMPLETED</span>
+            <h3><i class="fa-solid fa-wallet"></i> Pocketflow</h3>
+
+            <p>
+                Konsep: Dompet digital yang membuat aliran uang (cash flow) pengguna jadi lebih teratur dan praktis. Tujuan alurnya adalah memangkas proses transaksi, seperti kirim uang atau top-up, agar selesai dalam hitungan detik dengan jumlah klik minimal.
+            </p>
+
+            <div class="project-btn">
+                <a href="https://dompet-digital-saya.netlify.app" target="_blank">
+                    masuk
                 </a>
             </div>
 
         </div>
 
     </div>
-
 </section>
 
     <!-- ================= CONTACT ================= -->
@@ -340,7 +426,7 @@ Weather App
     <footer>
 
         <p>
-            © 2026 Hilmy Zaky | All Rights Reserved
+            Dirancang dan dikodekan sendiri oleh Hilmy © 2026.<br>Open to full-time opportunities
         </p>
 
     </footer>
