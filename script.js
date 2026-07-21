@@ -29,10 +29,23 @@ function playBootSound() {
 }
 
 const startBtn = document.getElementById("startLoading");
+const openingSound = document.getElementById("openingSound");
+const navButtonSound = document.getElementById("navButtonSound");
+let hasStartedPortfolio = false;
+
+function playSound(audio) {
+    if (!audio) return;
+
+    audio.currentTime = 0;
+    audio.play().catch(() => {
+        // Browser dapat memblokir suara jika halaman belum pernah diinteraksikan.
+    });
+}
 
 startBtn.addEventListener("click", () => {
 
     startBtn.style.display = "none";
+    hasStartedPortfolio = true;
 
     playBootSound();
 
@@ -103,21 +116,15 @@ const interval = setInterval(() => {
 
         startTyping(); // mulai mengetik setelah loading selesai
 
+        if (hasStartedPortfolio) {
+            playSound(openingSound);
+        }
+
     }, 500);
 
 }
 
 }, 35);
-startBtn.addEventListener("click", () => {
-
-    startBtn.style.display = "none";
-
-    playBootSound();
-
-
-
-});
-
 // ==============================
 // Dotted Surface Background — now made of actual square pixels
 // ==============================
@@ -274,6 +281,7 @@ startBtn.addEventListener("click", () => {
             moveMascotTo(active);
         });
         item.addEventListener("click", () => {
+            playSound(navButtonSound);
             setActive(item);
         });
     });

@@ -858,6 +858,183 @@ footer{
 }
 
 }
+@media(max-width:768px){
+    footer{
+        padding:30px 20px 112px;
+    }
+
+    header{
+        padding:16px 20px;
+    }
+
+    .logo{
+        font-size:12px;
+    }
+
+    section{
+        padding:72px 20px;
+    }
+
+    section h2{
+        margin-bottom:34px;
+        font-size:16px;
+        line-height:1.6;
+    }
+
+    .home{
+        min-height:auto;
+        flex-direction:column-reverse;
+        justify-content:center;
+        gap:30px;
+        padding:110px 20px 72px;
+        text-align:center;
+    }
+
+    .home-text,
+    .home-img{
+        width:100%;
+    }
+
+    .home-text h1{
+        font-size:28px;
+        line-height:1.45;
+        margin:14px 0;
+    }
+
+    .home-text h2{
+        font-size:14px;
+    }
+
+    .home-text p{
+        margin:20px auto;
+        font-size:16px;
+    }
+
+    .home-img img{
+        width:min(72vw,260px);
+    }
+
+    .btn{
+        width:100%;
+        max-width:300px;
+        padding:15px 18px;
+    }
+
+    #about p{
+        min-height:0;
+        padding:22px 18px;
+        font-size:16px;
+    }
+
+    .skill-box{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:16px;
+    }
+
+    .card{
+        padding:24px 12px;
+    }
+
+    .card i{
+        font-size:38px;
+    }
+
+    .card h3{
+        font-size:9px;
+    }
+
+    .experience-box{
+        grid-template-columns:1fr;
+        gap:22px;
+    }
+
+    .experience-card{
+        min-height:0;
+        padding:24px 20px;
+    }
+
+    .experience-card h3{
+        font-size:11px;
+    }
+
+    .project-box{
+        grid-template-columns:1fr;
+        gap:24px;
+    }
+
+    .project-card img{
+        height:185px;
+    }
+
+    .project-card h3{
+        font-size:10px;
+        line-height:1.7;
+    }
+
+    .project-card p{
+        font-size:16px;
+    }
+
+    .project-btn{
+        margin:18px;
+    }
+
+    .project-btn a{
+        width:100%;
+        padding:14px 16px;
+        text-align:center;
+    }
+
+    .contact-terminal{
+        padding:22px 16px;
+        box-shadow:5px 5px 0 #000;
+    }
+
+    .contact-terminal h3{
+        font-size:13px;
+    }
+
+    .contact-item{
+        gap:14px;
+        padding:14px 8px;
+        margin-bottom:10px;
+    }
+
+    .contact-item i{
+        width:28px;
+        font-size:24px;
+    }
+
+    .contact-item span{
+        font-size:16px;
+    }
+
+    .anime-navbar{
+        bottom:14px;
+        width:calc(100% - 24px);
+        gap:2px;
+        padding:6px;
+    }
+
+    .nav-item{
+        flex:1;
+        justify-content:center;
+        padding:11px 0;
+    }
+
+    .nav-icon{
+        font-size:17px;
+    }
+
+    .nav-mascot{
+        top:-42px;
+    }
+
+    .skull-icon{
+        font-size:26px;
+    }
+}
+
 @media (max-width:375px){
 
 .home-text h1{
