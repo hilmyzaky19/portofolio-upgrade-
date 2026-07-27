@@ -244,6 +244,7 @@ header{
     transform:translateX(-50%);
     animation:skull-bob 1.4s steps(4) infinite;
     filter:contrast(1.2) saturate(1.1);
+    transform-origin:center bottom;
 }
 
 .skull-icon{
@@ -255,10 +256,35 @@ header{
     color:var(--cream);
     font-size:30px;
     text-shadow:3px 3px 0 rgba(212,175,55,.7);
+    animation:skull-breathe 2.8s steps(6) infinite;
 }
+
+.skull-eye{
+    position:absolute;
+    top:15px;
+    width:6px;
+    height:7px;
+    border-radius:50%;
+    background:var(--gold);
+    box-shadow:0 0 4px var(--gold), 0 0 9px rgba(255,46,108,.8);
+    animation:skull-blink 3.2s steps(2) infinite;
+}
+
+.skull-eye-left{ left:11px; }
+.skull-eye-right{ right:11px; animation-delay:.08s; }
 
 .nav-mascot.hovered .skull-wrap{
     animation:skull-shake .4s steps(4) infinite;
+}
+
+.nav-mascot.hovered .skull-eye{
+    background:var(--pink);
+    box-shadow:0 0 5px var(--pink), 0 0 12px var(--gold);
+    animation:skull-look .55s steps(3) infinite alternate;
+}
+
+.nav-mascot.celebrate .skull-wrap{
+    animation:skull-jump .45s steps(5) 2;
 }
 
 @keyframes skull-bob{
@@ -270,6 +296,27 @@ header{
     0%,100%{ transform:translateX(-50%) rotate(0deg); }
     25%{ transform:translateX(-50%) rotate(-8deg); }
     75%{ transform:translateX(-50%) rotate(8deg); }
+}
+
+@keyframes skull-breathe{
+    0%,100%{ transform:scale(1); filter:brightness(1); }
+    50%{ transform:scale(1.06); filter:brightness(1.18); }
+}
+
+@keyframes skull-blink{
+    0%, 86%, 100%{ transform:scaleY(1); opacity:1; }
+    90%, 94%{ transform:scaleY(.12); opacity:.65; }
+}
+
+@keyframes skull-look{
+    from{ transform:translateX(-1px) scale(1.08); }
+    to{ transform:translateX(1px) scale(1.08); }
+}
+
+@keyframes skull-jump{
+    0%,100%{ transform:translateX(-50%) translateY(0) rotate(0); }
+    45%{ transform:translateX(-50%) translateY(-10px) rotate(-6deg) scale(1.12); }
+    70%{ transform:translateX(-50%) translateY(1px) rotate(5deg); }
 }
 
 .skull-spark{
@@ -289,6 +336,18 @@ header{
 @keyframes spark-pop{
     0%,100%{ opacity:0; transform:scale(0); }
     50%{ opacity:1; transform:scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .skull-wrap,
+    .skull-icon,
+    .skull-eye,
+    .nav-mascot.hovered .skull-wrap,
+    .nav-mascot.hovered .skull-eye,
+    .nav-mascot.celebrate .skull-wrap,
+    .nav-mascot.hovered .skull-spark{
+        animation:none;
+    }
 }
 
 @media(max-width:768px){
